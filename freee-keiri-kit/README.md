@@ -18,19 +18,12 @@
 | `docs/動画マニュアル_台本.md` | 画面録画マニュアルの台本（全5話） |
 | `inbox/` `outbox/` | 入力データ置き場／Claude の作業記録 |
 
-## 初回セットアップ（盛坪さんのPC）
-1. このフォルダ `freee-keiri-kit` を丸ごとPCにコピー（または git clone）
-2. Claude Code に freee MCP を追加（リモートMCP）：
-   ```bash
-   claude mcp add --transport http freee https://mcp.freee.co.jp/mcp
-   ```
-   ※ URL は freee 公式（freee-mcp の README）で最新を確認してください。
-3. freee API Skill を追加：
-   ```bash
-   npx skills add freee/freee-mcp
-   ```
-4. フォルダで `claude` を起動し「今どの事業所？」と聞く → freee ログイン・許可（ハゼモト建設の権限があるアカウントで）
-5. `CLAUDE.md` の事業所表に ハゼモト建設の company_id を追記（Claude に「追記して」と頼めばOK）
+## 使い始め方
+※ 盛坪さん・田中さんの Claude Code は、すでに freee に接続済みです（追加の設定は不要）。
+1. このフォルダ `freee-keiri-kit` を PC の分かりやすい場所に置く
+2. このフォルダで Claude Code を開く
+3. 最初に「今どの事業所？」と聞き、作業する事業所（ハゼモト建設／あかねパートナーズ）を確認する
+4. `prompts/盛坪さん用_プロンプト集.md` の例文をコピーし、【 】だけ書き換えて貼る
 
 ## 日常の流れ
 ```
